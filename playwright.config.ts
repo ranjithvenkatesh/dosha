@@ -4,6 +4,7 @@ import { defineConfig, devices } from "@playwright/test";
  * End-to-end tests. By default they build the app and run `vite preview`.
  * Set BASE_URL to test something already running, such as the Docker image in CI
  * (docker run -p 8080:8080 ... then BASE_URL=http://localhost:8080).
+ * BASE_URL may include a subpath, such as http://localhost:8081/dosha-quiz/ (keep the trailing slash).
  * Set CHROMIUM_PATH to use a locally installed Chromium instead of Playwright's own.
  */
 const baseURL = process.env.BASE_URL ?? "http://localhost:4173";

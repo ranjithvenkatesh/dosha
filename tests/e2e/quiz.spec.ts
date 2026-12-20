@@ -11,7 +11,7 @@ import {
 } from "./helpers";
 
 test("header shows the logo and title, footer shows the disclaimer", async ({ page }) => {
-  await page.goto("/");
+  await page.goto("./");
   await expect(page).toHaveTitle("Moss and Lichens Labs | Dosha Quiz");
   const brand = page.getByRole("banner").getByRole("button");
   await expect(brand).toHaveText("Moss and Lichens Labs | Dosha Quiz");
@@ -24,7 +24,7 @@ test("header shows the logo and title, footer shows the disclaimer", async ({ pa
 });
 
 test("welcome screen explains the quiz", async ({ page }) => {
-  await page.goto("/");
+  await page.goto("./");
   await expect(page.getByRole("heading", { level: 1, name: "Discover your Dosha" })).toBeVisible();
   await expect(page.getByText(/under 5 minutes/)).toBeVisible();
   await expect(page.getByText(/not a medical diagnosis/)).toBeVisible();
@@ -172,12 +172,12 @@ test("share sends only the type and the quiz URL", async ({ page }) => {
   await completeTest(page, "adult", answerSet(8, 7, 3));
   await page.getByRole("button", { name: "Share" }).click();
   const shared = await page.evaluate(() => (window as unknown as { shared: unknown[] }).shared);
-  const origin = new URL(page.url()).origin;
+  const { origin, pathname } = new URL(page.url());
   expect(shared).toEqual([
     {
       title: "Moss and Lichens Labs | Dosha Quiz",
       text: "I'm Vata-Pitta! Find your Dosha with this quick quiz:",
-      url: `${origin}/`,
+      url: `${origin}${pathname}`,
     },
   ]);
 });

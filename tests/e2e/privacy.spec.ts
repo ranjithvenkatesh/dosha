@@ -27,13 +27,13 @@ test("no data leaves the browser and nothing is stored", async ({ page, context,
 });
 
 test("welcome screen has a privacy note", async ({ page }) => {
-  await page.goto("/");
+  await page.goto("./");
   await expect(page.getByRole("main")).toContainText("Your answers stay in this browser");
 });
 
 test("the Docker image sends a strict Content-Security-Policy", async ({ request }) => {
   test.skip(!process.env.BASE_URL, "only the nginx image sets headers; vite preview does not");
-  const response = await request.get("/");
+  const response = await request.get("./");
   const csp = response.headers()["content-security-policy"] ?? "";
   expect(csp).toContain("default-src 'self'");
   expect(csp).toContain("connect-src 'self'");

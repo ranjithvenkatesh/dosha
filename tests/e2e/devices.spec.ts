@@ -22,13 +22,13 @@ async function expectTapTargets(page: Page) {
 }
 
 test("layout fits the screen and tap targets are large enough", async ({ page }) => {
-  await page.goto("/");
+  await page.goto("./");
   await expectNoHorizontalScroll(page);
   await expectTapTargets(page);
   await startTest(page, "teen");
   await expectNoHorizontalScroll(page);
   await expectTapTargets(page);
-  await page.goto("/");
+  await page.goto("./");
   await completeTest(page, "teen", answerSet(8, 7, 3));
   await expectNoHorizontalScroll(page);
   await expectTapTargets(page);

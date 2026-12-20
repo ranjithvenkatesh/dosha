@@ -112,6 +112,47 @@ The image works on normal PCs and servers (amd64) and on ARM machines such as a 
 
 The container serves plain HTTP on port 8080. To put it on a public website, run it behind a web server or proxy that handles HTTPS, such as Caddy, nginx or Traefik, and send traffic to port 8080. The container has a health check at `/healthz`.
 
+### Serve it under a subpath
+
+You can serve the quiz at a subpath, such as `https://example.com/dosha-quiz/`, without changing the image. All links inside the quiz are relative, and the container works whether your proxy removes the subpath or passes it through.
+
+Two things to get right:
+
+- **Keep the slash at the end** of the address: `/dosha-quiz/`, not `/dosha-quiz`. Have your proxy redirect the address without the slash to the one with it.
+- **Send the whole subpath** to the container, not just the page itself.
+
+nginx:
+
+```nginx
+location = /dosha-quiz { return 301 /dosha-quiz/; }
+location /dosha-quiz/ {
+    proxy_pass http://localhost:8080/;   # the slash at the end removes /dosha-quiz
+}
+```
+
+Caddy:
+
+```caddy
+example.com {
+    redir /dosha-quiz /dosha-quiz/
+    handle_path /dosha-quiz/* {
+        reverse_proxy localhost:8080
+    }
+}
+```
+
+Traefik (Docker labels):
+
+```yaml
+labels:
+  - traefik.http.routers.dosha.rule=Host(`example.com`) && PathPrefix(`/dosha-quiz`)
+  - traefik.http.routers.dosha.middlewares=dosha-strip
+  - traefik.http.middlewares.dosha-strip.stripprefix.prefixes=/dosha-quiz
+  - traefik.http.services.dosha.loadbalancer.server.port=8080
+```
+
+If the page loads but stays blank, open the browser's developer tools and look at the Network tab. Files that fail to load show which address the proxy is not forwarding.
+
 ### Build the image yourself
 
 ```sh

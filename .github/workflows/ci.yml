@@ -64,6 +64,21 @@ jobs:
         run: npx playwright test
         env:
           BASE_URL: http://localhost:8080
+      - name: Serve the image under a subpath behind a reverse proxy
+        run: |
+          docker network create dosha-net
+          docker network connect dosha-net dosha
+          docker run -d --name proxy --network dosha-net -p 8081:8081 \
+            -v "$PWD/tests/e2e/subpath-proxy.conf:/etc/nginx/conf.d/default.conf:ro" nginx:alpine
+          for i in $(seq 1 30); do curl -fsS http://localhost:8081/strip/ >/dev/null && break; sleep 1; done
+      - name: Playwright tests under /strip/ (proxy removes the subpath)
+        run: npx playwright test --project=chromium
+        env:
+          BASE_URL: http://localhost:8081/strip/
+      - name: Playwright tests under /keep/ (proxy passes the subpath through)
+        run: npx playwright test --project=chromium
+        env:
+          BASE_URL: http://localhost:8081/keep/
       - uses: actions/upload-artifact@v7
         if: failure()
         with:
