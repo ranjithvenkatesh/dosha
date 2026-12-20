@@ -154,7 +154,7 @@ To test a running Docker container instead, start it as shown above, then run:
 BASE_URL=http://localhost:8080 npm run test:e2e
 ```
 
-Every pull request runs all of these tests on GitHub. You can see the results under the repository's **Actions** tab.
+Every pull request runs all of these tests on GitHub. You can see the results under the repository's **Actions** tab. Changes that only touch Markdown files or the `docs/` folder skip the tests and don't publish a new image.
 
 ## Change the quiz text
 

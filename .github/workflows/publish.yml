@@ -1,9 +1,14 @@
 name: Publish Docker image
 
+# Documentation-only changes (Markdown files and docs/) don't publish a new image.
+# Release tags (v*) always publish.
 on:
   push:
     branches: [main]
     tags: ["v*"]
+    paths-ignore:
+      - "**.md"
+      - "docs/**"
 
 permissions:
   contents: read
