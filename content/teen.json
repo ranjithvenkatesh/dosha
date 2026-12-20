@@ -1,0 +1,150 @@
+{
+  "id": "teen",
+  "name": "Teen test",
+  "questions": [
+    {
+      "title": "My build",
+      "answers": {
+        "vata": "Lean; I grow tall fast and it is hard to put on weight",
+        "pitta": "Medium and athletic",
+        "kapha": "Sturdy; I put on weight easily"
+      }
+    },
+    {
+      "title": "My skin",
+      "answers": {
+        "vata": "Dry or flaky",
+        "pitta": "Gets breakouts or redness easily",
+        "kapha": "Smooth and on the oily side"
+      }
+    },
+    {
+      "title": "Hunger",
+      "answers": {
+        "vata": "I snack at random times or forget to eat",
+        "pitta": "I get 'hangry' if a meal is late",
+        "kapha": "I can wait, but I love comfort food"
+      }
+    },
+    {
+      "title": "My tummy",
+      "answers": {
+        "vata": "Often bloated or gassy",
+        "pitta": "Heartburn or upset after spicy food",
+        "kapha": "Heavy and sleepy after lunch"
+      }
+    },
+    {
+      "title": "Temperature",
+      "answers": {
+        "vata": "I am usually cold",
+        "pitta": "I am usually hot and sweat easily",
+        "kapha": "I am fine, but hate cold, damp days"
+      }
+    },
+    {
+      "title": "Sleep",
+      "answers": {
+        "vata": "My mind races and I struggle to fall asleep",
+        "pitta": "I sleep well and wake up alert",
+        "kapha": "I love sleeping in; school mornings are hard"
+      }
+    },
+    {
+      "title": "In class",
+      "answers": {
+        "vata": "Lots of ideas, but my attention drifts",
+        "pitta": "Focused; I like being the best",
+        "kapha": "Steady; I like a clear routine"
+      }
+    },
+    {
+      "title": "Learning",
+      "answers": {
+        "vata": "I pick things up fast and forget fast",
+        "pitta": "I understand quickly and remember well",
+        "kapha": "I take my time, then remember for ages"
+      }
+    },
+    {
+      "title": "Homework",
+      "answers": {
+        "vata": "I start many things and finish few",
+        "pitta": "I plan and finish on time",
+        "kapha": "I put it off, then finish steadily"
+      }
+    },
+    {
+      "title": "Sport and play",
+      "answers": {
+        "vata": "I love variety and get bored quickly",
+        "pitta": "I am competitive and hate losing",
+        "kapha": "I have stamina and enjoy a relaxed pace"
+      }
+    },
+    {
+      "title": "Before an exam I feel",
+      "answers": {
+        "vata": "Nervous and worried",
+        "pitta": "Irritated or frustrated",
+        "kapha": "Quiet; I avoid it, sleep or snack"
+      }
+    },
+    {
+      "title": "Friends",
+      "answers": {
+        "vata": "Many friends; I move between groups",
+        "pitta": "A small group, and I am often the leader",
+        "kapha": "A few close friends for years"
+      }
+    },
+    {
+      "title": "When I talk",
+      "answers": {
+        "vata": "Fast, jumping between topics",
+        "pitta": "Clear; I like a good debate",
+        "kapha": "Quietly; I am a good listener"
+      }
+    },
+    {
+      "title": "Screens",
+      "answers": {
+        "vata": "I jump between apps and scroll a lot",
+        "pitta": "I play games to win",
+        "kapha": "I binge-watch shows to relax"
+      }
+    },
+    {
+      "title": "My moods",
+      "answers": {
+        "vata": "Change quickly",
+        "pitta": "Intense, but they pass",
+        "kapha": "Slow to change; I am easy-going"
+      }
+    },
+    {
+      "title": "Weather I like least",
+      "answers": {
+        "vata": "Cold and windy",
+        "pitta": "Hot sun",
+        "kapha": "Rainy and grey"
+      }
+    },
+    {
+      "title": "My energy in the day",
+      "answers": {
+        "vata": "Bursts and crashes",
+        "pitta": "Strong until I get hungry",
+        "kapha": "Slow mornings, better later"
+      }
+    },
+    {
+      "title": "My room",
+      "answers": {
+        "vata": "Messy, with many projects on the go",
+        "pitta": "Neat and organised",
+        "kapha": "Cosy, full of things I keep"
+      }
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "intro": {
+    "heading": "What are Doshas?",
+    "text": "In Ayurveda, India's traditional system of wellbeing, everything is made of five elements: space, air, fire, water and earth. In the body they combine into three energies called Doshas. Everyone has all three, but most people have one or two that are stronger. That mix is your natural type (Prakriti). Knowing it helps you choose food and habits that keep you feeling balanced.",
+    "table": {
+      "vata": {
+        "elements": "Air and space",
+        "inBalance": "Creative, lively, quick-thinking",
+        "outOfBalance": "Anxious, restless, dry skin, bloating, poor sleep"
+      },
+      "pitta": {
+        "elements": "Fire and water",
+        "inBalance": "Focused, confident, strong digestion",
+        "outOfBalance": "Irritable, overheated, acidity, skin rashes"
+      },
+      "kapha": {
+        "elements": "Earth and water",
+        "inBalance": "Calm, loyal, strong, steady",
+        "outOfBalance": "Sluggish, heavy, congested, low motivation"
+      }
+    }
+  },
+  "yourDosha": {
+    "heading": "Your Dosha",
+    "headlineSingle": "You are mostly {primary}",
+    "headlineDual": "You are {primary}-{secondary}",
+    "headlineTridoshic": "You are Tridoshic: all three Doshas are balanced"
+  },
+  "descriptions": {
+    "teen": {
+      "vata": "You are full of ideas and energy, and you love new things. You think fast and make friends easily. When you are stressed you may worry, sleep badly or forget to eat, so a calm daily routine helps you a lot.",
+      "pitta": "You are focused and smart, and you like to win. You learn fast, and others often look to you to lead. When you are stressed you can get cross or too hot, so slow down and make time for fun.",
+      "kapha": "You are calm and kind, and you are a loyal friend. You have lots of stamina, and once you learn something you keep it. When you feel low you may get slow or sleepy, so moving your body and trying new things helps.",
+      "tridoshic": "Your three Doshas are close to equal, which is quite rare. You can be calm, focused and creative at different times. To stay balanced, eat and live with the seasons: warm food when it is cold, cool food when it is hot, and lots of movement in spring."
+    },
+    "adult": {
+      "vata": "Vata types are quick, creative and enthusiastic, with a lively mind and a light frame. You adapt fast and love variety. Out of balance, Vata shows up as worry, restless sleep, dry skin and irregular digestion, so warmth and a steady routine are your best allies.",
+      "pitta": "Pitta types are sharp, driven and confident, with strong digestion and a natural ability to lead. You set goals and reach them. Out of balance, Pitta shows up as irritability, overheating, acidity or skin flare-ups, so cooling food, regular meals and time to unwind keep you at your best.",
+      "kapha": "Kapha types are calm, steady and caring, with good stamina and a strong build. You are loyal and patient, and people rely on you. Out of balance, Kapha shows up as sluggishness, weight gain, congestion or low motivation, so daily exercise, lighter food and new challenges help you thrive.",
+      "tridoshic": "Your three Doshas are almost equal, a balanced type called Tridoshic. You can draw on Vata's creativity, Pitta's focus and Kapha's steadiness. The best way to stay balanced is to eat and live with the seasons, and to adjust whenever one Dosha starts to feel too strong."
+    }
+  },
+  "advice": {
+    "heading": "Food and habits that help",
+    "vata": {
+      "title": "Vata: warm, grounded, regular",
+      "favour": "Warm, cooked, moist food. Soups, stews, rice, oats, root vegetables, ripe sweet fruit, nuts, ghee, warm milk, ginger and cinnamon.",
+      "reduce": "Cold, raw or dry food: salads, crackers, iced drinks, too much caffeine.",
+      "habits": "Eat and sleep at the same times each day. Bed by 10 pm. Gentle exercise such as yoga, walking or swimming. Warm oil self-massage. Keep warm.",
+      "teenTips": "Pack a warm lunch or snack. Keep a fixed bedtime and put screens away 1 hour before. Break homework into small steps."
+    },
+    "pitta": {
+      "title": "Pitta: cool, calm, moderate",
+      "favour": "Cool and fresh food. Leafy greens, cucumber, sweet fruit (melon, mango, pears), rice, coconut, mint, coriander and fennel.",
+      "reduce": "Hot, spicy, salty, fried and sour food: chilli, vinegar, alcohol, too much coffee.",
+      "habits": "Don't skip meals. Take breaks and avoid the midday sun. Cooling exercise such as swimming or evening walks. Make time for fun, not only goals.",
+      "teenTips": "Carry a water bottle and a snack so you never get \"hangry\". Count to ten before reacting. Remember sport is for fun too."
+    },
+    "kapha": {
+      "title": "Kapha: light, warm, active",
+      "favour": "Light, warm, spiced food. Steamed vegetables, beans and lentils, apples, berries, barley, millet, ginger, black pepper and turmeric.",
+      "reduce": "Heavy, oily, sweet and cold food: fried snacks, cheese, sweets, ice cream, large portions.",
+      "habits": "Wake early (before 6:30 am). Exercise hard every day: running, dancing, team sport. Avoid daytime naps. Try new things to stay motivated.",
+      "teenTips": "Get up with your first alarm. Move between study blocks. Study with a friend to keep going."
+    },
+    "tridoshic": {
+      "title": "Tridoshic: seasonal, varied, regular",
+      "favour": "Fresh, home-cooked food with lots of different flavours. Warm, cooked meals in autumn and winter, cool and fresh food in summer, and light, spiced food in spring.",
+      "reduce": "Extremes: very heavy, very spicy, very cold or highly processed food, and skipping meals.",
+      "habits": "Keep regular times for meals and sleep. Exercise most days and match it to the season: gentle in autumn, cooling in summer, more active in late winter and spring. If one Dosha starts to feel too strong, follow its advice for a while.",
+      "teenTips": "Eat three proper meals a day. Keep a regular bedtime. Mix calm time, active time and fun time in your week."
+    },
+    "dualSeasonLine": "You have two strong Doshas. Lean on each one's advice in its season: Vata in autumn and early winter, Pitta in summer, Kapha in late winter and spring."
+  },
+  "disclaimer": {
+    "heading": "Before you change anything",
+    "all": "This quiz is for education and fun. It is not a medical diagnosis. Talk to a doctor or a qualified Ayurvedic practitioner before making big changes to your diet or health routine.",
+    "teen": "Talk to a parent or guardian before changing what you eat."
+  },
+  "share": {
+    "text": "I'm {type}! Find your Dosha with this quick quiz:"
+  }
+}
