@@ -1,0 +1,150 @@
+{
+  "id": "adult",
+  "name": "Adult test",
+  "questions": [
+    {
+      "title": "Body frame",
+      "answers": {
+        "vata": "Thin and light; hard to gain weight",
+        "pitta": "Medium and muscular",
+        "kapha": "Broad and solid; gains weight easily"
+      }
+    },
+    {
+      "title": "Skin",
+      "answers": {
+        "vata": "Dry, rough or cool",
+        "pitta": "Warm, sensitive, flushes or freckles easily",
+        "kapha": "Smooth, thick, soft or oily"
+      }
+    },
+    {
+      "title": "Hair",
+      "answers": {
+        "vata": "Dry, frizzy or thin",
+        "pitta": "Fine; early greying or thinning",
+        "kapha": "Thick, wavy and lustrous"
+      }
+    },
+    {
+      "title": "Appetite",
+      "answers": {
+        "vata": "Irregular; I forget meals or graze",
+        "pitta": "Strong; I get irritable if I skip a meal",
+        "kapha": "Steady; I can skip meals without trouble"
+      }
+    },
+    {
+      "title": "Digestion",
+      "answers": {
+        "vata": "Gas or bloating is common",
+        "pitta": "Acidity or heartburn is common",
+        "kapha": "Slow; I feel heavy after meals"
+      }
+    },
+    {
+      "title": "Body temperature",
+      "answers": {
+        "vata": "Cold hands and feet; I love warmth",
+        "pitta": "I run hot and prefer cool places",
+        "kapha": "Comfortable, but I dislike cold and damp"
+      }
+    },
+    {
+      "title": "Sleep",
+      "answers": {
+        "vata": "Light and easily interrupted",
+        "pitta": "Moderate and sound",
+        "kapha": "Deep and long; hard to wake up"
+      }
+    },
+    {
+      "title": "Energy",
+      "answers": {
+        "vata": "Comes in bursts, then I tire",
+        "pitta": "Strong and focused",
+        "kapha": "Steady and lasting, but slow to start"
+      }
+    },
+    {
+      "title": "Speech",
+      "answers": {
+        "vata": "Fast and talkative",
+        "pitta": "Sharp, precise and persuasive",
+        "kapha": "Slow, calm and measured"
+      }
+    },
+    {
+      "title": "Under stress I become",
+      "answers": {
+        "vata": "Anxious and worried",
+        "pitta": "Irritable or angry",
+        "kapha": "Withdrawn; I avoid the problem"
+      }
+    },
+    {
+      "title": "Memory",
+      "answers": {
+        "vata": "Learn fast, forget fast",
+        "pitta": "Sharp and clear",
+        "kapha": "Slow to learn, never forget"
+      }
+    },
+    {
+      "title": "Decisions",
+      "answers": {
+        "vata": "I change my mind often",
+        "pitta": "I decide quickly and firmly",
+        "kapha": "I take my time and stick with it"
+      }
+    },
+    {
+      "title": "Weather I like least",
+      "answers": {
+        "vata": "Cold, dry and windy",
+        "pitta": "Hot and sunny",
+        "kapha": "Cold, wet and grey"
+      }
+    },
+    {
+      "title": "Activity style",
+      "answers": {
+        "vata": "Restless; always on the move",
+        "pitta": "Competitive and goal-driven",
+        "kapha": "Relaxed; I prefer a gentle pace"
+      }
+    },
+    {
+      "title": "Money",
+      "answers": {
+        "vata": "I spend on impulse",
+        "pitta": "I spend on planned, quality purchases",
+        "kapha": "I save and hold on to things"
+      }
+    },
+    {
+      "title": "At my best I am",
+      "answers": {
+        "vata": "Creative and enthusiastic",
+        "pitta": "Courageous and ambitious",
+        "kapha": "Loving, patient and calm"
+      }
+    },
+    {
+      "title": "Weight over time",
+      "answers": {
+        "vata": "I lose weight easily",
+        "pitta": "Stays fairly stable",
+        "kapha": "I gain weight easily"
+      }
+    },
+    {
+      "title": "Daily routine",
+      "answers": {
+        "vata": "Irregular; every day is different",
+        "pitta": "Organised and planned",
+        "kapha": "Steady; I don't like change"
+      }
+    }
+  ]
+}

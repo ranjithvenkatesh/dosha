@@ -1,0 +1,19 @@
+{
+  "title": "Dosha Quiz",
+  "welcome": {
+    "heading": "Discover your Dosha",
+    "paragraphs": [
+      "Ayurveda is India's traditional system of wellbeing. It says each of us has a natural mix of three energies, called Doshas: Vata, Pitta and Kapha.",
+      "Answer 18 quick questions to find your main Dosha, plus the food and daily habits that suit you. It takes under 5 minutes.",
+      "This quiz is for education and fun. It is not a medical diagnosis."
+    ],
+    "start": "Start"
+  },
+  "choose": {
+    "heading": "Choose your test",
+    "teen": "I am 13 to 17",
+    "adult": "I am 18 or older",
+    "under13": "Younger than 13? This quiz is not designed for you yet. Ask a parent or teacher to explore Ayurveda with you."
+  },
+  "privacyNote": "Your answers stay in this browser. Nothing is stored or sent to a server, no account is needed, and there are no trackers or cookies."
+}
