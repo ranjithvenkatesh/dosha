@@ -1,66 +1,182 @@
-# Dosha
+# Dosha Quiz
 
-A Dosha quiz with two tests, Teen (13 to 17) and Adult (18+), of 18 questions each, followed by a one-page result that explains Doshas, the user's own Dosha, and the food and habits that help keep it in balance.
+Find your Ayurvedic Dosha in under 5 minutes.
 
-- Specification (Confluence): https://mossandlichens.atlassian.net/wiki/spaces/DOSHA/pages/5537794/Dosha+Quiz+Specification
-- Implementation plan (Confluence): https://mossandlichens.atlassian.net/wiki/spaces/DOSHA/pages/5668865/Dosha+Quiz+Implementation+Plan
-- Backlog (Jira): https://mossandlichens.atlassian.net/jira/software/projects/DOSHA/boards
+Ayurveda is India's traditional system of wellbeing. It says each of us has a mix of three energies, called **Doshas**: Vata, Pitta and Kapha. This quiz asks 18 short questions and then shows you which Dosha (or Doshas) is strongest in you, with food and daily habits that suit you.
 
-The quiz is a static, browser-only app: no backend, no login, no analytics, no cookies. Answers stay in browser memory and are never stored or sent anywhere.
+- **Two tests:** a Teen test for ages 13 to 17, and an Adult test for 18 and older.
+- **One-page result** that you can print or save as a PDF.
+- **Private:** no account, no tracking, no cookies. Your answers never leave your browser.
 
-## Run the Docker image
+> This quiz is for education and fun. It is not a medical diagnosis.
 
-Every merge to `main` publishes `ghcr.io/ranjithvenkatesh/dosha:main` (and `sha-<short>`). A release tag `vX.Y.Z` publishes `X.Y.Z`, `X.Y` and `latest`. Images are built for linux/amd64 and linux/arm64.
+## How the quiz works
+
+### 1. Start
+
+Read a short introduction and press **Start**.
+
+<img src="docs/screenshots/1-welcome.png" alt="Welcome screen with a short introduction to Ayurveda and a Start button" width="300">
+
+### 2. Choose your test
+
+Pick the Teen test or the Adult test. The quiz never asks for your age or birthday.
+
+<img src="docs/screenshots/2-choose-test.png" alt="Test choice screen with 'I am 13 to 17' and 'I am 18 or older' buttons" width="300">
+
+### 3. Answer 18 questions
+
+Each question has three answers. Pick the one that fits you best and press **Next**. The bar at the top shows how far you are. You can press **Back** at any time to change an answer.
+
+<img src="docs/screenshots/3-question.png" alt="Question 7 of 18, 'In class', with three answers to choose from" width="300">
+
+### 4. See your result
+
+Your result fits on one page. It has four parts:
+
+1. **What are Doshas?** A short explanation and a table of the three Doshas.
+2. **Your Dosha:** your type (for example "You are Pitta-Kapha"), a bar with your three percentages, and what that type means.
+3. **Food and habits that help:** what to eat more of, what to eat less of, and daily habits. The Teen test adds tips for school life.
+4. **Before you change anything:** a reminder to talk to a doctor (and, for teens, a parent or guardian) before changing your diet.
+
+At the bottom you can **Retake** the quiz, **Switch** to the other test, **Print / Save PDF**, or **Share** your type. Sharing sends only your type and a link to the quiz, never your answers.
+
+<img src="docs/screenshots/4-result.png" alt="Result page for a Pitta-Kapha teen, with the Dosha table, percentage bar, descriptions, food and habit advice, and buttons" width="700">
+
+### How your type is worked out
+
+Each answer gives one point to Vata, Pitta or Kapha, so the three scores add up to 18.
+
+- If all three scores are within 2 points of each other, you are **Tridoshic** (all three are balanced).
+- Otherwise, if your top two scores are within 2 points, you have **two strong Doshas**, for example Vata-Pitta.
+- Otherwise, you are **mostly one Dosha**.
+
+## Run your own copy with Docker
+
+The quiz comes as a ready-made Docker image. It is a small web server that serves the quiz pages. It needs no database and stores nothing.
+
+You need [Docker](https://docs.docker.com/get-docker/) installed.
+
+### Start it
 
 ```sh
-docker run --rm -p 8080:8080 ghcr.io/ranjithvenkatesh/dosha:main
+docker run -d --name dosha -p 8080:8080 --restart unless-stopped ghcr.io/ranjithvenkatesh/dosha:main
 ```
 
-Then open http://localhost:8080. The container runs nginx as a non-root user on port 8080 and has a health check at `/healthz`.
+Then open **http://localhost:8080** in your browser.
 
-GHCR packages start private. If `docker pull` asks for a login, either run `docker login ghcr.io` with a GitHub token that has `read:packages`, or make the package public under the repository's **Packages** settings on GitHub.
+To use a different port, change the first number. For example, `-p 3000:8080` serves the quiz at http://localhost:3000.
 
-To build the image yourself:
+### Stop, update or remove it
 
 ```sh
+docker stop dosha        # stop
+docker start dosha       # start again
+
+# update to the newest version
+docker pull ghcr.io/ranjithvenkatesh/dosha:main
+docker rm -f dosha
+docker run -d --name dosha -p 8080:8080 --restart unless-stopped ghcr.io/ranjithvenkatesh/dosha:main
+```
+
+### With Docker Compose
+
+Save this as `compose.yaml`:
+
+```yaml
+services:
+  dosha:
+    image: ghcr.io/ranjithvenkatesh/dosha:main
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
+```
+
+Then run `docker compose up -d`. To update later, run `docker compose pull && docker compose up -d`.
+
+### Which version to use
+
+| Tag                         | What you get                                                |
+| --------------------------- | ----------------------------------------------------------- |
+| `main`                      | The latest version. It changes every time the code changes. |
+| `1.0.0` (and other numbers) | A fixed release. It never changes. Best for a stable setup. |
+| `latest`                    | The newest numbered release.                                |
+
+The image works on normal PCs and servers (amd64) and on ARM machines such as a Raspberry Pi 4 or Apple Silicon Mac (arm64).
+
+### Putting it on the internet
+
+The container serves plain HTTP on port 8080. To put it on a public website, run it behind a web server or proxy that handles HTTPS, such as Caddy, nginx or Traefik, and send traffic to port 8080. The container has a health check at `/healthz`.
+
+### Build the image yourself
+
+```sh
+git clone https://github.com/ranjithvenkatesh/dosha.git
+cd dosha
 docker build -t dosha .
-docker run --rm -p 8080:8080 dosha
+docker run -d --name dosha -p 8080:8080 dosha
 ```
 
-## Develop
+## Try it on your computer without Docker
 
-Needs Node.js 22.12 or later (CI and the image use Node 26).
+You need [Node.js](https://nodejs.org/) version 22.12 or newer.
 
 ```sh
+git clone https://github.com/ranjithvenkatesh/dosha.git
+cd dosha
 npm ci
-npm run dev        # dev server at http://localhost:5173
-npm run lint       # ESLint and Prettier
-npm run typecheck
-npm test           # unit tests: scoring, content, reading level
-npm run build      # validates content, then builds to dist/
-npm run test:e2e   # Playwright: all browsers and devices
+npm run dev
 ```
 
-End-to-end tests build the app and run `vite preview` by default. To test a running Docker container instead, set `BASE_URL=http://localhost:8080`. To use an already installed Chromium, set `CHROMIUM_PATH`.
+Then open **http://localhost:5173**. The page reloads by itself when you change a file.
 
-## Layout
+## Run the tests
 
-| Path                       | What                                                                              |
-| -------------------------- | --------------------------------------------------------------------------------- |
-| `content/`                 | All quiz text, as JSON. See [content/README.md](content/README.md).               |
-| `src/content/`             | Content schema (Zod), validation and readability helpers.                         |
-| `src/scoring/`             | The scoring engine (`score.ts`) and result naming.                                |
-| `src/state/`               | Quiz state: screens, answers, shuffled answer order.                              |
-| `src/components/`          | Screens: welcome, test choice, question, result.                                  |
-| `tests/unit/`              | Vitest tests.                                                                     |
-| `tests/e2e/`               | Playwright tests: quiz flow, print, share, accessibility (axe), devices, privacy. |
-| `Dockerfile`, `nginx.conf` | The published image.                                                              |
-| `.github/workflows/`       | `ci.yml` (every pull request and push), `publish.yml` (main and `v*` tags).       |
+```sh
+npm test            # quick checks: scoring, content and reading level
+npm run lint        # code style
+npm run typecheck   # type checks
+npm run build       # checks the quiz text, then builds the site into dist/
+```
 
-## Scoring
+The browser tests click through the whole quiz in Chrome, Firefox, Safari, phones and a tablet. They also check accessibility, printing on one page and privacy.
 
-Each answer adds one point to its Dosha (18 in total). Rules, checked in order: **Tridoshic** if the highest and lowest totals differ by 2 or less; **Dual** if the top two differ by 2 or less (higher named first, ties in Vata, Pitta, Kapha order); otherwise **Single**. Percentages use largest-remainder rounding so they always add up to 100.
+```sh
+npx playwright install --with-deps   # first time only: downloads the browsers
+npm run test:e2e                     # run all browser tests
+npx playwright test --project=chromium   # only Chrome, faster
+npx playwright show-report           # open the report in your browser
+```
 
-## Release
+To test a running Docker container instead, start it as shown above, then run:
 
-Tag `main` with `v1.0.0` and push the tag. `publish.yml` pushes `ghcr.io/ranjithvenkatesh/dosha:1.0.0`, `:1.0` and `:latest`.
+```sh
+BASE_URL=http://localhost:8080 npm run test:e2e
+```
+
+Every pull request runs all of these tests on GitHub. You can see the results under the repository's **Actions** tab.
+
+## Change the quiz text
+
+All the words in the quiz (questions, answers, result text) are in the [`content/`](content) folder as JSON files. You can change them without touching any code. See [content/README.md](content/README.md) for how the files are laid out. The build checks the files and tells you exactly what is wrong if something is missing.
+
+## For developers
+
+| Path                       | What                                                                                               |
+| -------------------------- | -------------------------------------------------------------------------------------------------- |
+| `content/`                 | All quiz text, as JSON.                                                                            |
+| `src/content/`             | Content schema (Zod), validation and readability helpers.                                          |
+| `src/scoring/`             | The scoring engine and result naming.                                                              |
+| `src/state/`               | Quiz state: screens, answers and the shuffled answer order.                                        |
+| `src/components/`          | Screens: welcome, test choice, question, result.                                                   |
+| `tests/unit/`              | Vitest tests.                                                                                      |
+| `tests/e2e/`               | Playwright tests: quiz flow, print, share, accessibility (axe), devices, privacy.                  |
+| `Dockerfile`, `nginx.conf` | The published image: nginx as a non-root user on port 8080, with a strict Content-Security-Policy. |
+| `.github/workflows/`       | `ci.yml` runs on every pull request; `publish.yml` publishes the image from `main` and `v*` tags.  |
+
+To make a release, tag `main` with a version such as `v1.0.0` and push the tag. GitHub then publishes the `1.0.0`, `1.0` and `latest` images.
+
+Built with React, TypeScript and Vite.
+
+- Specification: https://mossandlichens.atlassian.net/wiki/spaces/DOSHA/pages/5537794/Dosha+Quiz+Specification
+- Implementation plan: https://mossandlichens.atlassian.net/wiki/spaces/DOSHA/pages/5668865/Dosha+Quiz+Implementation+Plan
