@@ -538,8 +538,8 @@ dd {
 
   :root {
     background: #fff;
-    font-size: 9pt;
-    line-height: 1.32;
+    font-size: 8.6pt;
+    line-height: 1.28;
   }
 
   body,
@@ -612,7 +612,7 @@ dd {
   }
 
   table {
-    font-size: 9pt;
+    font-size: 8.4pt;
   }
 
   th,

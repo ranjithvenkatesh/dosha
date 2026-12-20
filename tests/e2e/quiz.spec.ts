@@ -142,6 +142,8 @@ for (const testId of ["teen", "adult"] as TestId[]) {
 }
 
 test("retake clears answers and switch test changes test", async ({ page }) => {
+  // Three full runs of 18 questions: allow more than the default 30 s on slow emulated devices.
+  test.setTimeout(90_000);
   await completeTest(page, "teen", answerSet(18, 0, 0));
   await page.getByRole("button", { name: "Retake" }).click();
   await expect(page.getByText("Question 1 of 18")).toBeVisible();
