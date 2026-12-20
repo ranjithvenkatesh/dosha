@@ -10,7 +10,7 @@ async function expectNoViolations(page: Page) {
 }
 
 test("welcome and test choice screens", async ({ page }) => {
-  await page.goto("/");
+  await page.goto("./");
   await expectNoViolations(page);
   await page.getByRole("button", { name: "Start" }).click();
   await expectNoViolations(page);
@@ -44,7 +44,7 @@ test("the whole Teen test can be done with the keyboard only", async ({
   test.skip(!!isMobile, "keyboard check runs on desktop browsers");
   // Desktop Safari only tabs to buttons when "Press Tab to highlight each item" is on.
   test.skip(browserName === "webkit", "Safari tab order depends on a user setting");
-  await page.goto("/");
+  await page.goto("./");
   await expect(page.getByRole("heading", { level: 1 })).toBeFocused();
   await page.keyboard.press("Tab"); // focus starts on the heading, so Start is next
   await expect(page.getByRole("button", { name: "Start" })).toBeFocused();

@@ -59,7 +59,13 @@ export function App() {
     <>
       <header className="site-header">
         <button type="button" className="brand" onClick={() => dispatch({ type: "home" })}>
-          <img className="logo" src="/logo.jpg" alt="" width="40" height="40" />
+          <img
+            className="logo"
+            src={`${import.meta.env.BASE_URL}logo.jpg`}
+            alt=""
+            width="40"
+            height="40"
+          />
           <span>{content.site.title}</span>
         </button>
       </header>

@@ -22,7 +22,7 @@ export function answerSet(v: number, p: number, k: number): Dosha[] {
 }
 
 export async function startTest(page: Page, test: TestId) {
-  await page.goto("/");
+  await page.goto("./");
   await page.getByRole("button", { name: "Start" }).click();
   await page
     .getByRole("button", { name: test === "teen" ? /I am 13 to 17/ : /I am 18 or older/ })

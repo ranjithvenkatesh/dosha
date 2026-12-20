@@ -24,6 +24,9 @@ function validateContentPlugin(): Plugin {
 
 export default defineConfig({
   plugins: [react(), validateContentPlugin()],
+  // Relative asset paths, so the same build works at a domain root and under any subpath
+  // (for example https://example.com/dosha-quiz/).
+  base: "./",
   build: {
     modulePreload: { polyfill: false },
   },
