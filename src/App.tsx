@@ -46,19 +46,26 @@ export function App() {
       />
     );
   } else {
-    screen = <Welcome content={content.site.welcome} onStart={() => dispatch({ type: "start" })} />;
+    screen = (
+      <Welcome
+        content={content.site.welcome}
+        privacyNote={content.site.privacyNote}
+        onStart={() => dispatch({ type: "start" })}
+      />
+    );
   }
 
   return (
     <>
-      <header className="site-header no-print">
+      <header className="site-header">
         <button type="button" className="brand" onClick={() => dispatch({ type: "home" })}>
-          {content.site.title}
+          <img className="logo" src="/logo.jpg" alt="" width="40" height="40" />
+          <span>{content.site.title}</span>
         </button>
       </header>
       <main id="main">{screen}</main>
       <footer className="site-footer">
-        <p>{content.site.privacyNote}</p>
+        <p>{content.site.footerDisclaimer}</p>
       </footer>
     </>
   );

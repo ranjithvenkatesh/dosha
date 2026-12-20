@@ -29,6 +29,7 @@ const teenText: Record<string, string> = {
   "seasonal line": r.advice.dualSeasonLine,
   disclaimer: `${r.disclaimer.all} ${r.disclaimer.teen}`,
   "privacy note": content.site.privacyNote,
+  "footer disclaimer": content.site.footerDisclaimer,
 };
 
 describe("Teen reading level", () => {

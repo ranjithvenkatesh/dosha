@@ -3,10 +3,11 @@ import { useFocusOnMount } from "./useFocusOnMount";
 
 interface Props {
   content: SiteContent["welcome"];
+  privacyNote: string;
   onStart: () => void;
 }
 
-export function Welcome({ content, onStart }: Props) {
+export function Welcome({ content, privacyNote, onStart }: Props) {
   const heading = useFocusOnMount<HTMLHeadingElement>();
   return (
     <section className="screen welcome" aria-labelledby="welcome-heading">
@@ -21,6 +22,7 @@ export function Welcome({ content, onStart }: Props) {
           {content.start}
         </button>
       </div>
+      <p className="note privacy">{privacyNote}</p>
     </section>
   );
 }

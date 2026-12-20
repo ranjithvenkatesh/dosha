@@ -18,7 +18,9 @@ test.describe("one printed page", () => {
       await expect(page.locator(".advice-card")).toHaveCount(2);
       await page.emulateMedia({ media: "print" });
       await expect(page.getByRole("button", { name: "Retake" })).toBeHidden();
-      await expect(page.getByText("Talk to a parent or guardian")).toBeVisible();
+      await expect(page.getByText("Talk to a parent or guardian before changing")).toBeVisible();
+      await expect(page.getByRole("banner").locator("img.logo")).toBeVisible();
+      await expect(page.getByRole("contentinfo")).toBeVisible();
       const pdf = await page.pdf({ format, printBackground: true, preferCSSPageSize: true });
       expect(pageCount(pdf)).toBe(1);
     });

@@ -1,4 +1,4 @@
-# Dosha Quiz
+# Moss and Lichens Labs | Dosha Quiz
 
 Find your Ayurvedic Dosha in under 5 minutes.
 
@@ -8,7 +8,7 @@ Ayurveda is India's traditional system of wellbeing. It says each of us has a mi
 - **One-page result** that you can print or save as a PDF.
 - **Private:** no account, no tracking, no cookies. Your answers never leave your browser.
 
-> This quiz is for education and fun. It is not a medical diagnosis.
+> This quiz is for education and fun. It is not a medical diagnosis. Teens should use the suggestions only together with a parent or guardian. Adults should check with a doctor or dietician before changing their diet.
 
 ## How the quiz works
 
@@ -42,6 +42,10 @@ Your result fits on one page. It has four parts:
 At the bottom you can **Retake** the quiz, **Switch** to the other test, **Print / Save PDF**, or **Share** your type. Sharing sends only your type and a link to the quiz, never your answers.
 
 <img src="docs/screenshots/4-result.png" alt="Result page for a Pitta-Kapha teen, with the Dosha table, percentage bar, descriptions, food and habit advice, and buttons" width="700">
+
+**Print / Save PDF** gives you the same result on one page, with the logo at the top and a margin on every side.
+
+<img src="docs/screenshots/5-printed-result.png" alt="The printed result on one A4 page, with the Moss and Lichens Labs logo at the top" width="500">
 
 ### How your type is worked out
 
