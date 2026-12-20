@@ -84,6 +84,7 @@ export const siteSchema = z.strictObject({
     under13: text,
   }),
   privacyNote: text,
+  footerDisclaimer: text,
 });
 export type SiteContent = z.infer<typeof siteSchema>;
 

@@ -10,6 +10,19 @@ import {
   type TestId,
 } from "./helpers";
 
+test("header shows the logo and title, footer shows the disclaimer", async ({ page }) => {
+  await page.goto("/");
+  await expect(page).toHaveTitle("Moss and Lichens Labs | Dosha Quiz");
+  const brand = page.getByRole("banner").getByRole("button");
+  await expect(brand).toHaveText("Moss and Lichens Labs | Dosha Quiz");
+  const logo = brand.locator("img.logo");
+  await expect(logo).toBeVisible();
+  expect(await logo.evaluate((img: HTMLImageElement) => img.naturalWidth)).toBeGreaterThan(0);
+  const footer = page.getByRole("contentinfo");
+  await expect(footer).toContainText("Teens: use them only together with a parent or guardian.");
+  await expect(footer).toContainText("Adults: check with a doctor or dietician");
+});
+
 test("welcome screen explains the quiz", async ({ page }) => {
   await page.goto("/");
   await expect(page.getByRole("heading", { level: 1, name: "Discover your Dosha" })).toBeVisible();
@@ -129,6 +142,8 @@ for (const testId of ["teen", "adult"] as TestId[]) {
 }
 
 test("retake clears answers and switch test changes test", async ({ page }) => {
+  // Three full runs of 18 questions: allow more than the default 30 s on slow emulated devices.
+  test.setTimeout(90_000);
   await completeTest(page, "teen", answerSet(18, 0, 0));
   await page.getByRole("button", { name: "Retake" }).click();
   await expect(page.getByText("Question 1 of 18")).toBeVisible();
@@ -160,7 +175,7 @@ test("share sends only the type and the quiz URL", async ({ page }) => {
   const origin = new URL(page.url()).origin;
   expect(shared).toEqual([
     {
-      title: "Dosha Quiz",
+      title: "Moss and Lichens Labs | Dosha Quiz",
       text: "I'm Vata-Pitta! Find your Dosha with this quick quiz:",
       url: `${origin}/`,
     },

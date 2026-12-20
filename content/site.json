@@ -1,5 +1,5 @@
 {
-  "title": "Dosha Quiz",
+  "title": "Moss and Lichens Labs | Dosha Quiz",
   "welcome": {
     "heading": "Discover your Dosha",
     "paragraphs": [
@@ -15,5 +15,6 @@
     "adult": "I am 18 or older",
     "under13": "Younger than 13? This quiz is not designed for you yet. Ask a parent or teacher to explore Ayurveda with you."
   },
-  "privacyNote": "Your answers stay in this browser. Nothing is stored or sent to a server, no account is needed, and there are no trackers or cookies."
+  "privacyNote": "Your answers stay in this browser. Nothing is stored or sent to a server, no account is needed, and there are no trackers or cookies.",
+  "footerDisclaimer": "The suggestions in this quiz are general ideas, not medical advice. Teens: use them only together with a parent or guardian. Adults: check with a doctor or dietician before you change your diet."
 }

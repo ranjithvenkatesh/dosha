@@ -26,9 +26,9 @@ test("no data leaves the browser and nothing is stored", async ({ page, context,
   expect(storage).toEqual({ local: 0, session: 0 });
 });
 
-test("footer has a privacy note", async ({ page }) => {
+test("welcome screen has a privacy note", async ({ page }) => {
   await page.goto("/");
-  await expect(page.getByRole("contentinfo")).toContainText("Your answers stay in this browser");
+  await expect(page.getByRole("main")).toContainText("Your answers stay in this browser");
 });
 
 test("the Docker image sends a strict Content-Security-Policy", async ({ request }) => {

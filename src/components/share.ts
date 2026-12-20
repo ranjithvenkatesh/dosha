@@ -10,7 +10,7 @@ export async function shareResult(text: string): Promise<string> {
   const url = quizUrl();
   if (typeof navigator.share === "function") {
     try {
-      await navigator.share({ title: "Dosha Quiz", text, url });
+      await navigator.share({ title: "Moss and Lichens Labs | Dosha Quiz", text, url });
       return "";
     } catch (error) {
       if (error instanceof DOMException && error.name === "AbortError") return "";

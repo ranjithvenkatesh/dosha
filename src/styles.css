@@ -80,20 +80,37 @@ h3 {
 }
 
 .site-header {
-  background: var(--accent);
+  background: #fff;
+  border-bottom: 1px solid var(--border);
   padding: 0.5rem 1rem;
 }
 
 .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
   background: none;
   border: 0;
-  color: #fff;
+  border-radius: 8px;
+  color: var(--accent-strong);
   font: inherit;
   font-weight: 700;
-  font-size: 1.1rem;
+  font-size: 1.05rem;
+  text-align: left;
   cursor: pointer;
   min-height: 44px;
   padding: 0 0.25rem;
+}
+
+.logo {
+  width: 40px;
+  height: 40px;
+  flex: none;
+}
+
+.privacy {
+  margin-top: 1.25rem;
+  font-size: 0.9rem;
 }
 
 .site-footer {
@@ -516,13 +533,13 @@ dd {
 /* One printed page (A4 or Letter) */
 @media print {
   @page {
-    margin: 10mm;
+    margin: 18mm;
   }
 
   :root {
     background: #fff;
-    font-size: 9.6pt;
-    line-height: 1.32;
+    font-size: 8.6pt;
+    line-height: 1.28;
   }
 
   body,
@@ -536,9 +553,24 @@ dd {
     -webkit-print-color-adjust: exact;
   }
 
-  .no-print,
-  .site-header {
+  .no-print {
     display: none !important;
+  }
+
+  .site-header {
+    padding: 0 0 4pt;
+    margin-bottom: 6pt;
+  }
+
+  .brand {
+    min-height: 0;
+    padding: 0;
+    font-size: 11pt;
+  }
+
+  .logo {
+    width: 26pt;
+    height: 26pt;
   }
 
   main {
@@ -580,7 +612,7 @@ dd {
   }
 
   table {
-    font-size: 9pt;
+    font-size: 8.4pt;
   }
 
   th,
