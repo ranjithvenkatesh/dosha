@@ -1,0 +1,10 @@
+[Unit]
+Description=Update the Dosha quiz container to the newest image
+Wants=network-online.target
+After=network-online.target docker.service
+Requires=docker.service
+
+[Service]
+Type=oneshot
+Environment=DOSHA_DIR=/opt/apps/dosha-quiz
+ExecStart=/usr/local/bin/dosha-update.sh
