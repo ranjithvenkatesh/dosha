@@ -98,6 +98,8 @@ services:
 
 Then run `docker compose up -d`. To update later, run `docker compose pull && docker compose up -d`.
 
+To update automatically every 15 minutes on a server, use the script and systemd timer in [`deploy/`](deploy/README.md).
+
 ### Which version to use
 
 | Tag                         | What you get                                                |
