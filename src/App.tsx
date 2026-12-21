@@ -4,7 +4,7 @@ import { QuestionScreen } from "./components/QuestionScreen";
 import { Result } from "./components/Result";
 import { Welcome } from "./components/Welcome";
 import { content } from "./content";
-import { initialState, isComplete, quizReducer, shuffleOrder } from "./state/quiz";
+import { doshasFor, initialState, isComplete, quizReducer, shuffleOrder } from "./state/quiz";
 
 export function App() {
   const [state, dispatch] = useReducer(quizReducer, initialState);
@@ -30,7 +30,7 @@ export function App() {
         total={test.questions.length}
         selected={state.answers[state.index] ?? null}
         missingAnswer={state.missingAnswer}
-        onSelect={(dosha) => dispatch({ type: "select", dosha })}
+        onSelect={(answer) => dispatch({ type: "select", answer })}
         onNext={() => dispatch({ type: "next" })}
         onBack={() => dispatch({ type: "back" })}
       />
@@ -39,7 +39,7 @@ export function App() {
     screen = (
       <Result
         test={test.id}
-        answers={state.answers}
+        answers={doshasFor(test, state.answers)}
         content={content.results}
         onRetake={() => dispatch({ type: "retake", order: shuffleOrder() })}
         onSwitchTest={() => dispatch({ type: "switchTest", order: shuffleOrder() })}

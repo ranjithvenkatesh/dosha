@@ -1,20 +1,22 @@
-import type { Dosha, Question } from "../content/schema";
+import type { Question } from "../content/schema";
 import { useFocusOnMount } from "./useFocusOnMount";
 
 interface Props {
   question: Question;
-  order: Dosha[];
+  /** Answer indexes in the order to show them. */
+  order: number[];
   index: number;
   total: number;
-  selected: Dosha | null;
+  /** Index of the chosen answer. */
+  selected: number | null;
   missingAnswer: boolean;
-  onSelect: (dosha: Dosha) => void;
+  onSelect: (answer: number) => void;
   onNext: () => void;
   onBack: () => void;
 }
 
 /**
- * One question with its three answers as a radio group, in a shuffled order.
+ * One question with its four answers as a radio group, in a shuffled order.
  * The Dosha behind an answer is never rendered: options are identified by position only.
  */
 export function QuestionScreen(props: Props) {
@@ -47,14 +49,19 @@ export function QuestionScreen(props: Props) {
           props.onNext();
         }}
       >
-        <fieldset aria-describedby={missingAnswer ? "missing-answer" : undefined}>
+        <fieldset
+          aria-describedby={missingAnswer ? "question-context missing-answer" : "question-context"}
+        >
           <legend>
             <h1 id="question-heading" ref={heading} tabIndex={-1}>
               {question.title}
             </h1>
           </legend>
+          <p id="question-context" className="question-context">
+            {question.context}
+          </p>
           <div className="options">
-            {order.map((dosha, position) => {
+            {order.map((answer, position) => {
               const id = `${name}-option-${position + 1}`;
               return (
                 <label key={id} htmlFor={id} className="option">
@@ -62,10 +69,10 @@ export function QuestionScreen(props: Props) {
                     type="radio"
                     id={id}
                     name={name}
-                    checked={selected === dosha}
-                    onChange={() => props.onSelect(dosha)}
+                    checked={selected === answer}
+                    onChange={() => props.onSelect(answer)}
                   />
-                  <span>{question.answers[dosha]}</span>
+                  <span>{question.answers[answer]?.text}</span>
                 </label>
               );
             })}

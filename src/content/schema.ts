@@ -6,15 +6,41 @@ export type Dosha = (typeof DOSHAS)[number];
 
 export const QUESTION_COUNT = 18;
 
+/** Answers per question: one per Dosha, plus a second answer for one of them. */
+export const ANSWER_COUNT = 4;
+
+/** How often each Dosha gets the extra answer in a test, so no Dosha is favoured. */
+export const EXTRA_ANSWERS_PER_DOSHA = QUESTION_COUNT / DOSHAS.length;
+
 const text = z.string().trim().min(1);
 
+export const doshaSchema = z.enum(DOSHAS);
+
+/** One answer. Its Dosha is never shown to the user. */
+export const answerSchema = z.strictObject({ text, dosha: doshaSchema });
+
+/** The Dosha that has two answers in a question. */
+export const doubledDosha = (answers: readonly { dosha: Dosha }[]) =>
+  DOSHAS.find((d) => answers.filter((a) => a.dosha === d).length > 1);
+
 /**
- * One question. `answers` has exactly one answer per Dosha, keyed by Dosha.
- * The key is never shown to the user.
+ * One question: a title, a line of context to help people answer, and four answers.
+ * Every Dosha has at least one answer, and one Dosha has two, so the answers cannot be
+ * matched one-to-one with the Doshas.
  */
 export const questionSchema = z.strictObject({
   title: text,
-  answers: z.strictObject({ vata: text, pitta: text, kapha: text }),
+  context: text,
+  answers: z
+    .array(answerSchema)
+    .length(ANSWER_COUNT, `Each question must have exactly ${ANSWER_COUNT} answers`)
+    .superRefine((answers, ctx) => {
+      for (const dosha of DOSHAS) {
+        if (!answers.some((a) => a.dosha === dosha)) {
+          ctx.addIssue({ code: "custom", message: `Needs at least one ${dosha} answer` });
+        }
+      }
+    }),
 });
 
 export const testIdSchema = z.enum(["teen", "adult"]);
@@ -25,7 +51,18 @@ export const testSchema = z.strictObject({
   name: text,
   questions: z
     .array(questionSchema)
-    .length(QUESTION_COUNT, `Each test must have exactly ${QUESTION_COUNT} questions`),
+    .length(QUESTION_COUNT, `Each test must have exactly ${QUESTION_COUNT} questions`)
+    .superRefine((questions, ctx) => {
+      for (const dosha of DOSHAS) {
+        const count = questions.filter((q) => doubledDosha(q.answers) === dosha).length;
+        if (count !== EXTRA_ANSWERS_PER_DOSHA) {
+          ctx.addIssue({
+            code: "custom",
+            message: `${dosha} must have the extra answer in exactly ${EXTRA_ANSWERS_PER_DOSHA} questions, not ${count}`,
+          });
+        }
+      }
+    }),
 });
 export type QuizTest = z.infer<typeof testSchema>;
 export type Question = z.infer<typeof questionSchema>;
