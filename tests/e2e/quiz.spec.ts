@@ -2,6 +2,7 @@ import { expect, test } from "@playwright/test";
 import { toPercentages } from "../../src/scoring/score";
 import {
   answerAll,
+  answerText,
   answerSet,
   choose,
   completeTest,
@@ -26,7 +27,7 @@ test("header shows the logo and title, footer shows the disclaimer", async ({ pa
 test("welcome screen explains the quiz", async ({ page }) => {
   await page.goto("./");
   await expect(page.getByRole("heading", { level: 1, name: "Discover your Dosha" })).toBeVisible();
-  await expect(page.getByText(/under 5 minutes/)).toBeVisible();
+  await expect(page.getByText(/about 7 minutes/)).toBeVisible();
   await expect(page.getByText(/not a medical diagnosis/)).toBeVisible();
   await page.getByRole("button", { name: "Start" }).click();
   await expect(page.getByRole("heading", { name: "Choose your test" })).toBeVisible();
@@ -54,7 +55,7 @@ test("progress bar, required answers and back navigation", async ({ page }) => {
 
   await page.getByRole("button", { name: "Back" }).click();
   await expect(page.getByText("Question 1 of 18")).toBeVisible();
-  const pitta = tests.teen.questions[0]!.answers.pitta;
+  const pitta = answerText("teen", 0, "pitta");
   await expect(page.getByRole("radio", { name: pitta })).toBeChecked();
   const order2 = await page
     .getByRole("radio")

@@ -1,8 +1,8 @@
 # Moss and Lichens Labs | Dosha Quiz
 
-Find your Ayurvedic Dosha in under 5 minutes.
+Find your Ayurvedic Dosha in about 7 minutes.
 
-Ayurveda is India's traditional system of wellbeing. It says each of us has a mix of three energies, called **Doshas**: Vata, Pitta and Kapha. This quiz asks 18 short questions and then shows you which Dosha (or Doshas) is strongest in you, with food and daily habits that suit you.
+Ayurveda is India's traditional system of wellbeing. It says each of us has a mix of three energies, called **Doshas**: Vata, Pitta and Kapha. This quiz asks 18 questions and then shows you which Dosha (or Doshas) is strongest in you, with food and daily habits that suit you.
 
 - **Two tests:** a Teen test for ages 13 to 17, and an Adult test for 18 and older.
 - **One-page result** that you can print or save as a PDF.
@@ -26,9 +26,9 @@ Pick the Teen test or the Adult test. The quiz never asks for your age or birthd
 
 ### 3. Answer 18 questions
 
-Each question has three answers. Pick the one that fits you best and press **Next**. The bar at the top shows how far you are. You can press **Back** at any time to change an answer.
+Each question has a short hint about what to think of, and four answers. Pick the one that fits you best and press **Next**. The bar at the top shows how far you are. You can press **Back** at any time to change an answer.
 
-<img src="docs/screenshots/3-question.png" alt="Question 7 of 18, 'In class', with three answers to choose from" width="300">
+<img src="docs/screenshots/3-question.png" alt="Question 7 of 18, 'What are you like in class?', with four answers to choose from" width="300">
 
 ### 4. See your result
 
@@ -49,7 +49,7 @@ At the bottom you can **Retake** the quiz, **Switch** to the other test, **Print
 
 ### How your type is worked out
 
-Each answer gives one point to Vata, Pitta or Kapha, so the three scores add up to 18.
+Each answer gives one point to Vata, Pitta or Kapha, so the three scores add up to 18. Every question has one answer for each Dosha plus a second answer for one of them, so you cannot simply pick "the Vata answer" each time.
 
 - If all three scores are within 2 points of each other, you are **Tridoshic** (all three are balanced).
 - Otherwise, if your top two scores are within 2 points, you have **two strong Doshas**, for example Vata-Pitta.

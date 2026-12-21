@@ -17,7 +17,7 @@ const teenText: Record<string, string> = {
     .map(sentence)
     .join(" "),
   "Teen questions": content.tests.teen.questions
-    .flatMap((q) => [q.title, ...Object.values(q.answers)])
+    .flatMap((q) => [q.title, q.context, ...q.answers.map((a) => a.text)])
     .map(sentence)
     .join(" "),
   "What are Doshas?": r.intro.text,
@@ -51,16 +51,17 @@ describe("time to a result", () => {
   // and 20 seconds for taps and page changes.
   const WORDS_PER_MINUTE = 200;
   for (const test of Object.values(content.tests)) {
-    it(`${test.name} takes under 5 minutes`, () => {
+    it(`${test.name} takes under 8 minutes`, () => {
       const words =
         wordCount(content.site.welcome.paragraphs.join(" ")) +
         wordCount(Object.values(content.site.choose).join(" ")) +
         test.questions.reduce(
-          (sum, q) => sum + wordCount([q.title, ...Object.values(q.answers)].join(" ")),
+          (sum, q) =>
+            sum + wordCount([q.title, q.context, ...q.answers.map((a) => a.text)].join(" ")),
           0,
         );
       const seconds = (words / WORDS_PER_MINUTE) * 60 + test.questions.length * 5 + 20;
-      expect(seconds).toBeLessThan(5 * 60);
+      expect(seconds).toBeLessThan(8 * 60);
     });
   }
 });

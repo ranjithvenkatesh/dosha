@@ -3,148 +3,400 @@
   "name": "Teen test",
   "questions": [
     {
-      "title": "My build",
-      "answers": {
-        "vata": "Lean; I grow tall fast and it is hard to put on weight",
-        "pitta": "Medium and athletic",
-        "kapha": "Sturdy; I put on weight easily"
-      }
+      "title": "How does your skin feel most of the time?",
+      "context": "Think about a normal week, not a day after sport or a cold, windy trip.",
+      "answers": [
+        {
+          "text": "Dry, and it gets rough or flaky in winter",
+          "dosha": "vata"
+        },
+        {
+          "text": "Warm, and it gets red, spotty or sunburnt fast",
+          "dosha": "pitta"
+        },
+        {
+          "text": "Cool to touch, and my lips crack easily",
+          "dosha": "vata"
+        },
+        {
+          "text": "Soft and smooth, and a bit oily",
+          "dosha": "kapha"
+        }
+      ]
     },
     {
-      "title": "My skin",
-      "answers": {
-        "vata": "Dry or flaky",
-        "pitta": "Gets breakouts or redness easily",
-        "kapha": "Smooth and on the oily side"
-      }
+      "title": "What happens when a meal is late?",
+      "context": "Picture a school day when lunch is an hour later than usual.",
+      "answers": [
+        {
+          "text": "I get cross or shaky until I eat",
+          "dosha": "pitta"
+        },
+        {
+          "text": "I hardly notice; I often forget to eat anyway",
+          "dosha": "vata"
+        },
+        {
+          "text": "I am fine; I can wait a long time",
+          "dosha": "kapha"
+        },
+        {
+          "text": "I get so hungry I can't think of much else",
+          "dosha": "pitta"
+        }
+      ]
     },
     {
-      "title": "Hunger",
-      "answers": {
-        "vata": "I snack at random times or forget to eat",
-        "pitta": "I get 'hangry' if a meal is late",
-        "kapha": "I can wait, but I love comfort food"
-      }
+      "title": "How does your tummy feel after a big meal?",
+      "context": "Think of a family dinner or a party, not a day when you were ill.",
+      "answers": [
+        {
+          "text": "Heavy and full for a long time",
+          "dosha": "kapha"
+        },
+        {
+          "text": "Bloated or gassy, even if I ate slowly",
+          "dosha": "vata"
+        },
+        {
+          "text": "Burning or sour, more so after spicy food",
+          "dosha": "pitta"
+        },
+        {
+          "text": "Sleepy; I want to lie down on the sofa",
+          "dosha": "kapha"
+        }
+      ]
     },
     {
-      "title": "My tummy",
-      "answers": {
-        "vata": "Often bloated or gassy",
-        "pitta": "Heartburn or upset after spicy food",
-        "kapha": "Heavy and sleepy after lunch"
-      }
+      "title": "How do you feel about hot and cold?",
+      "context": "Think about times when friends in the same room feel fine.",
+      "answers": [
+        {
+          "text": "My hands and feet are often cold",
+          "dosha": "vata"
+        },
+        {
+          "text": "I feel hot and sweat more than others",
+          "dosha": "pitta"
+        },
+        {
+          "text": "I am mostly fine, but cold, damp days get to me",
+          "dosha": "kapha"
+        },
+        {
+          "text": "I grab a hoodie when others are fine",
+          "dosha": "vata"
+        }
+      ]
     },
     {
-      "title": "Temperature",
-      "answers": {
-        "vata": "I am usually cold",
-        "pitta": "I am usually hot and sweat easily",
-        "kapha": "I am fine, but hate cold, damp days"
-      }
+      "title": "How do you sleep on a school night?",
+      "context": "Think about a normal week, not the night before a big test.",
+      "answers": [
+        {
+          "text": "My mind races and it takes ages to fall asleep",
+          "dosha": "vata"
+        },
+        {
+          "text": "I fall asleep fast, but I may wake up hot",
+          "dosha": "pitta"
+        },
+        {
+          "text": "I sleep deeply and hate getting up",
+          "dosha": "kapha"
+        },
+        {
+          "text": "I sleep well and wake up sharp and ready",
+          "dosha": "pitta"
+        }
+      ]
     },
     {
-      "title": "Sleep",
-      "answers": {
-        "vata": "My mind races and I struggle to fall asleep",
-        "pitta": "I sleep well and wake up alert",
-        "kapha": "I love sleeping in; school mornings are hard"
-      }
+      "title": "How does your energy change during the day?",
+      "context": "Think about a normal school day, from waking up to bedtime.",
+      "answers": [
+        {
+          "text": "I start slow, then keep going for hours",
+          "dosha": "kapha"
+        },
+        {
+          "text": "It comes in bursts, then I crash",
+          "dosha": "vata"
+        },
+        {
+          "text": "Calm and even; I rarely feel rushed",
+          "dosha": "kapha"
+        },
+        {
+          "text": "It is strong, but drops fast if I skip a meal",
+          "dosha": "pitta"
+        }
+      ]
     },
     {
-      "title": "In class",
-      "answers": {
-        "vata": "Lots of ideas, but my attention drifts",
-        "pitta": "Focused; I like being the best",
-        "kapha": "Steady; I like a clear routine"
-      }
+      "title": "What are you like in class?",
+      "context": "Pick a subject you find just okay, not your best one.",
+      "answers": [
+        {
+          "text": "Full of ideas, but my mind drifts off",
+          "dosha": "vata"
+        },
+        {
+          "text": "Focused; I want to get the best mark",
+          "dosha": "pitta"
+        },
+        {
+          "text": "I doodle, fidget or chat when I am bored",
+          "dosha": "vata"
+        },
+        {
+          "text": "Calm; I like it when the teacher sticks to a plan",
+          "dosha": "kapha"
+        }
+      ]
     },
     {
-      "title": "Learning",
-      "answers": {
-        "vata": "I pick things up fast and forget fast",
-        "pitta": "I understand quickly and remember well",
-        "kapha": "I take my time, then remember for ages"
-      }
+      "title": "How do you learn something new?",
+      "context": "Think of a new topic at school, a game or a skill like a dance.",
+      "answers": [
+        {
+          "text": "I get it fast and remember the key points",
+          "dosha": "pitta"
+        },
+        {
+          "text": "I pick it up fast, then forget it fast",
+          "dosha": "vata"
+        },
+        {
+          "text": "I want to know why it works before I move on",
+          "dosha": "pitta"
+        },
+        {
+          "text": "I take my time, but once I know it, I keep it",
+          "dosha": "kapha"
+        }
+      ]
     },
     {
-      "title": "Homework",
-      "answers": {
-        "vata": "I start many things and finish few",
-        "pitta": "I plan and finish on time",
-        "kapha": "I put it off, then finish steadily"
-      }
+      "title": "How do you deal with homework?",
+      "context": "Think about a big task that is due in a week.",
+      "answers": [
+        {
+          "text": "I start lots of bits and finish only some",
+          "dosha": "vata"
+        },
+        {
+          "text": "I need a nudge to start, then I keep going",
+          "dosha": "kapha"
+        },
+        {
+          "text": "I make a plan and finish on time",
+          "dosha": "pitta"
+        },
+        {
+          "text": "I leave it till late, then work through it calmly",
+          "dosha": "kapha"
+        }
+      ]
     },
     {
-      "title": "Sport and play",
-      "answers": {
-        "vata": "I love variety and get bored quickly",
-        "pitta": "I am competitive and hate losing",
-        "kapha": "I have stamina and enjoy a relaxed pace"
-      }
+      "title": "What do you enjoy most in sport and games?",
+      "context": "Think about PE at school or what you do with friends for fun.",
+      "answers": [
+        {
+          "text": "Trying new things; I get bored fast",
+          "dosha": "vata"
+        },
+        {
+          "text": "Winning; I hate to lose",
+          "dosha": "pitta"
+        },
+        {
+          "text": "A steady pace; I can keep going a long time",
+          "dosha": "kapha"
+        },
+        {
+          "text": "Quick moves, like dance, running or jumping",
+          "dosha": "vata"
+        }
+      ]
     },
     {
-      "title": "Before an exam I feel",
-      "answers": {
-        "vata": "Nervous and worried",
-        "pitta": "Irritated or frustrated",
-        "kapha": "Quiet; I avoid it, sleep or snack"
-      }
+      "title": "How do you feel the day before a big test?",
+      "context": "Think about how you feel inside, not how well you do.",
+      "answers": [
+        {
+          "text": "Fired up, but I snap at people who bother me",
+          "dosha": "pitta"
+        },
+        {
+          "text": "Nervous; I keep thinking of what could go wrong",
+          "dosha": "vata"
+        },
+        {
+          "text": "Driven; I go over my notes until they feel right",
+          "dosha": "pitta"
+        },
+        {
+          "text": "Quiet; I put it off and do something cosy",
+          "dosha": "kapha"
+        }
+      ]
     },
     {
-      "title": "Friends",
-      "answers": {
-        "vata": "Many friends; I move between groups",
-        "pitta": "A small group, and I am often the leader",
-        "kapha": "A few close friends for years"
-      }
+      "title": "What are you like with friends?",
+      "context": "Think about the friends you see most outside of class.",
+      "answers": [
+        {
+          "text": "I have lots of friends and move between groups",
+          "dosha": "vata"
+        },
+        {
+          "text": "I keep a few close friends for years",
+          "dosha": "kapha"
+        },
+        {
+          "text": "I often lead and pick what we do",
+          "dosha": "pitta"
+        },
+        {
+          "text": "I am the one friends come to when they are sad",
+          "dosha": "kapha"
+        }
+      ]
     },
     {
-      "title": "When I talk",
-      "answers": {
-        "vata": "Fast, jumping between topics",
-        "pitta": "Clear; I like a good debate",
-        "kapha": "Quietly; I am a good listener"
-      }
+      "title": "How do you talk with others?",
+      "context": "Think about a chat with friends at lunch.",
+      "answers": [
+        {
+          "text": "Fast; I jump from topic to topic",
+          "dosha": "vata"
+        },
+        {
+          "text": "Clearly; I like to argue my side",
+          "dosha": "pitta"
+        },
+        {
+          "text": "A lot, and I often lose track of my point",
+          "dosha": "vata"
+        },
+        {
+          "text": "Slowly and quietly; I listen more than I talk",
+          "dosha": "kapha"
+        }
+      ]
     },
     {
-      "title": "Screens",
-      "answers": {
-        "vata": "I jump between apps and scroll a lot",
-        "pitta": "I play games to win",
-        "kapha": "I binge-watch shows to relax"
-      }
+      "title": "How do you use your phone or screens?",
+      "context": "Think about a free evening with nothing planned.",
+      "answers": [
+        {
+          "text": "I play games and try hard to win",
+          "dosha": "pitta"
+        },
+        {
+          "text": "I jump between apps and scroll a lot",
+          "dosha": "vata"
+        },
+        {
+          "text": "I watch shows for hours to relax",
+          "dosha": "kapha"
+        },
+        {
+          "text": "I look things up and go deep on one topic",
+          "dosha": "pitta"
+        }
+      ]
     },
     {
-      "title": "My moods",
-      "answers": {
-        "vata": "Change quickly",
-        "pitta": "Intense, but they pass",
-        "kapha": "Slow to change; I am easy-going"
-      }
+      "title": "How do your moods change?",
+      "context": "Think about a usual week, with good days and bad days.",
+      "answers": [
+        {
+          "text": "Fast; I can go from happy to worried in minutes",
+          "dosha": "vata"
+        },
+        {
+          "text": "Slowly; it takes a lot to upset me",
+          "dosha": "kapha"
+        },
+        {
+          "text": "Strong, but they pass once I let them out",
+          "dosha": "pitta"
+        },
+        {
+          "text": "When I feel down, I stay down for a while",
+          "dosha": "kapha"
+        }
+      ]
     },
     {
-      "title": "Weather I like least",
-      "answers": {
-        "vata": "Cold and windy",
-        "pitta": "Hot sun",
-        "kapha": "Rainy and grey"
-      }
+      "title": "Which weather do you like least?",
+      "context": "Think about a day you have to spend outside.",
+      "answers": [
+        {
+          "text": "Cold and windy",
+          "dosha": "vata"
+        },
+        {
+          "text": "Hot and sunny",
+          "dosha": "pitta"
+        },
+        {
+          "text": "Dry air that makes my lips crack",
+          "dosha": "vata"
+        },
+        {
+          "text": "Wet and grey",
+          "dosha": "kapha"
+        }
+      ]
     },
     {
-      "title": "My energy in the day",
-      "answers": {
-        "vata": "Bursts and crashes",
-        "pitta": "Strong until I get hungry",
-        "kapha": "Slow mornings, better later"
-      }
+      "title": "What does your room look like most days?",
+      "context": "Think about a normal week, not just after a big clean-up.",
+      "answers": [
+        {
+          "text": "Neat; I know where everything is",
+          "dosha": "pitta"
+        },
+        {
+          "text": "Messy, with lots of half-done projects",
+          "dosha": "vata"
+        },
+        {
+          "text": "Cosy, and full of things I keep for years",
+          "dosha": "kapha"
+        },
+        {
+          "text": "Tidy, and I get cross when people move my things",
+          "dosha": "pitta"
+        }
+      ]
     },
     {
-      "title": "My room",
-      "answers": {
-        "vata": "Messy, with many projects on the go",
-        "pitta": "Neat and organised",
-        "kapha": "Cosy, full of things I keep"
-      }
+      "title": "What do you do when plans change at the last minute?",
+      "context": "Say a trip with friends is moved to another day.",
+      "answers": [
+        {
+          "text": "I am fine; I like surprises and new plans",
+          "dosha": "vata"
+        },
+        {
+          "text": "I am happy to stay home and relax",
+          "dosha": "kapha"
+        },
+        {
+          "text": "I get annoyed and try to fix the plan",
+          "dosha": "pitta"
+        },
+        {
+          "text": "I feel a bit thrown; I like to know what is coming",
+          "dosha": "kapha"
+        }
+      ]
     }
   ]
 }

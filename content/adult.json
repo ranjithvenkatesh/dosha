@@ -3,148 +3,400 @@
   "name": "Adult test",
   "questions": [
     {
-      "title": "Body frame",
-      "answers": {
-        "vata": "Thin and light; hard to gain weight",
-        "pitta": "Medium and muscular",
-        "kapha": "Broad and solid; gains weight easily"
-      }
+      "title": "How would you describe your natural build?",
+      "context": "Think about your frame over most of your adult life, not your current fitness.",
+      "answers": [
+        {
+          "text": "Slim and light, with narrow shoulders or hips",
+          "dosha": "vata"
+        },
+        {
+          "text": "Medium, with good muscle tone",
+          "dosha": "pitta"
+        },
+        {
+          "text": "Lanky, with long limbs and visible joints",
+          "dosha": "vata"
+        },
+        {
+          "text": "Broad and solid, with a sturdy frame",
+          "dosha": "kapha"
+        }
+      ]
     },
     {
-      "title": "Skin",
-      "answers": {
-        "vata": "Dry, rough or cool",
-        "pitta": "Warm, sensitive, flushes or freckles easily",
-        "kapha": "Smooth, thick, soft or oily"
-      }
+      "title": "What is your skin like most of the year?",
+      "context": "Leave out short-term changes from travel, illness or a new product.",
+      "answers": [
+        {
+          "text": "Warm and sensitive; it flushes or burns easily",
+          "dosha": "pitta"
+        },
+        {
+          "text": "Dry or rough, especially in cold weather",
+          "dosha": "vata"
+        },
+        {
+          "text": "Smooth, thick and soft, or on the oily side",
+          "dosha": "kapha"
+        },
+        {
+          "text": "Prone to rashes, acne or freckles",
+          "dosha": "pitta"
+        }
+      ]
     },
     {
-      "title": "Hair",
-      "answers": {
-        "vata": "Dry, frizzy or thin",
-        "pitta": "Fine; early greying or thinning",
-        "kapha": "Thick, wavy and lustrous"
-      }
+      "title": "How would you describe your hair?",
+      "context": "Think about its natural state, before colouring or styling.",
+      "answers": [
+        {
+          "text": "Thick, strong and glossy",
+          "dosha": "kapha"
+        },
+        {
+          "text": "Dry, frizzy or prone to split ends",
+          "dosha": "vata"
+        },
+        {
+          "text": "Fine and straight, with early greying or thinning",
+          "dosha": "pitta"
+        },
+        {
+          "text": "Heavy and plentiful; it holds a style well",
+          "dosha": "kapha"
+        }
+      ]
     },
     {
-      "title": "Appetite",
-      "answers": {
-        "vata": "Irregular; I forget meals or graze",
-        "pitta": "Strong; I get irritable if I skip a meal",
-        "kapha": "Steady; I can skip meals without trouble"
-      }
+      "title": "How does your appetite behave on a normal day?",
+      "context": "Consider a regular work or home day, not a holiday or a fast.",
+      "answers": [
+        {
+          "text": "Irregular; I forget meals, then suddenly feel starving",
+          "dosha": "vata"
+        },
+        {
+          "text": "Strong; I get irritable or light-headed if I skip a meal",
+          "dosha": "pitta"
+        },
+        {
+          "text": "Steady and modest; skipping a meal hardly bothers me",
+          "dosha": "kapha"
+        },
+        {
+          "text": "Small; I prefer to graze on snacks",
+          "dosha": "vata"
+        }
+      ]
     },
     {
-      "title": "Digestion",
-      "answers": {
-        "vata": "Gas or bloating is common",
-        "pitta": "Acidity or heartburn is common",
-        "kapha": "Slow; I feel heavy after meals"
-      }
+      "title": "Which digestive complaint do you notice most?",
+      "context": "Pick the one that turns up most often, even if it is mild.",
+      "answers": [
+        {
+          "text": "Gas, bloating or constipation",
+          "dosha": "vata"
+        },
+        {
+          "text": "Acidity or heartburn",
+          "dosha": "pitta"
+        },
+        {
+          "text": "A slow, heavy feeling after eating",
+          "dosha": "kapha"
+        },
+        {
+          "text": "Loose stools, especially after spicy or fried food",
+          "dosha": "pitta"
+        }
+      ]
     },
     {
-      "title": "Body temperature",
-      "answers": {
-        "vata": "Cold hands and feet; I love warmth",
-        "pitta": "I run hot and prefer cool places",
-        "kapha": "Comfortable, but I dislike cold and damp"
-      }
+      "title": "How does your body handle temperature?",
+      "context": "Compare yourself with others in the same room or office.",
+      "answers": [
+        {
+          "text": "Comfortable in most weather, but I dislike cold and damp",
+          "dosha": "kapha"
+        },
+        {
+          "text": "My hands and feet are often cold",
+          "dosha": "vata"
+        },
+        {
+          "text": "Warm, dry days suit me best",
+          "dosha": "kapha"
+        },
+        {
+          "text": "I run warm and sweat easily",
+          "dosha": "pitta"
+        }
+      ]
     },
     {
-      "title": "Sleep",
-      "answers": {
-        "vata": "Light and easily interrupted",
-        "pitta": "Moderate and sound",
-        "kapha": "Deep and long; hard to wake up"
-      }
+      "title": "How do you usually sleep?",
+      "context": "Think about a normal week without jet lag, a newborn or late shifts.",
+      "answers": [
+        {
+          "text": "Lightly; small noises wake me",
+          "dosha": "vata"
+        },
+        {
+          "text": "Soundly; six to seven hours is enough",
+          "dosha": "pitta"
+        },
+        {
+          "text": "I take long to fall asleep, or wake in the small hours",
+          "dosha": "vata"
+        },
+        {
+          "text": "Deeply and long; I find it hard to wake up",
+          "dosha": "kapha"
+        }
+      ]
     },
     {
-      "title": "Energy",
-      "answers": {
-        "vata": "Comes in bursts, then I tire",
-        "pitta": "Strong and focused",
-        "kapha": "Steady and lasting, but slow to start"
-      }
+      "title": "How does your energy run through the day?",
+      "context": "Consider an ordinary weekday after a decent night's sleep.",
+      "answers": [
+        {
+          "text": "Strong and focused, especially around midday",
+          "dosha": "pitta"
+        },
+        {
+          "text": "In bursts, followed by sudden tiredness",
+          "dosha": "vata"
+        },
+        {
+          "text": "Driven; I push hard and find it hard to stop",
+          "dosha": "pitta"
+        },
+        {
+          "text": "Steady and lasting, but slow to get going in the morning",
+          "dosha": "kapha"
+        }
+      ]
     },
     {
-      "title": "Speech",
-      "answers": {
-        "vata": "Fast and talkative",
-        "pitta": "Sharp, precise and persuasive",
-        "kapha": "Slow, calm and measured"
-      }
+      "title": "How do you tend to speak?",
+      "context": "Think about a relaxed conversation with colleagues or friends.",
+      "answers": [
+        {
+          "text": "Quickly, jumping between topics",
+          "dosha": "vata"
+        },
+        {
+          "text": "Slowly and calmly, with a soft voice",
+          "dosha": "kapha"
+        },
+        {
+          "text": "Sharply and precisely; I like to make my point",
+          "dosha": "pitta"
+        },
+        {
+          "text": "Sparingly; I would rather listen than talk",
+          "dosha": "kapha"
+        }
+      ]
     },
     {
-      "title": "Under stress I become",
-      "answers": {
-        "vata": "Anxious and worried",
-        "pitta": "Irritable or angry",
-        "kapha": "Withdrawn; I avoid the problem"
-      }
+      "title": "How do you react when you are under pressure?",
+      "context": "Think of a tight deadline or an unexpected problem at work or home.",
+      "answers": [
+        {
+          "text": "I worry and my thoughts spiral",
+          "dosha": "vata"
+        },
+        {
+          "text": "I get irritable, impatient or critical",
+          "dosha": "pitta"
+        },
+        {
+          "text": "I get scattered and can't settle on one thing",
+          "dosha": "vata"
+        },
+        {
+          "text": "I withdraw, avoid the problem or comfort-eat",
+          "dosha": "kapha"
+        }
+      ]
     },
     {
-      "title": "Memory",
-      "answers": {
-        "vata": "Learn fast, forget fast",
-        "pitta": "Sharp and clear",
-        "kapha": "Slow to learn, never forget"
-      }
+      "title": "How does your memory work?",
+      "context": "Think about learning a new process, name or skill.",
+      "answers": [
+        {
+          "text": "Sharp; I remember details I have focused on",
+          "dosha": "pitta"
+        },
+        {
+          "text": "I learn quickly but forget quickly",
+          "dosha": "vata"
+        },
+        {
+          "text": "Slow to learn, but I rarely forget",
+          "dosha": "kapha"
+        },
+        {
+          "text": "Strong for facts and arguments, weak for things that bore me",
+          "dosha": "pitta"
+        }
+      ]
     },
     {
-      "title": "Decisions",
-      "answers": {
-        "vata": "I change my mind often",
-        "pitta": "I decide quickly and firmly",
-        "kapha": "I take my time and stick with it"
-      }
+      "title": "How do you make decisions?",
+      "context": "Think about something that matters, such as a new job or a big purchase.",
+      "answers": [
+        {
+          "text": "I go back and forth and change my mind often",
+          "dosha": "vata"
+        },
+        {
+          "text": "Slowly; I like time to think it through",
+          "dosha": "kapha"
+        },
+        {
+          "text": "Quickly and firmly, once I have weighed the facts",
+          "dosha": "pitta"
+        },
+        {
+          "text": "I prefer to stick with what has worked before",
+          "dosha": "kapha"
+        }
+      ]
     },
     {
-      "title": "Weather I like least",
-      "answers": {
-        "vata": "Cold, dry and windy",
-        "pitta": "Hot and sunny",
-        "kapha": "Cold, wet and grey"
-      }
+      "title": "Which weather do you find hardest?",
+      "context": "Think about how it affects your body and mood, not just comfort.",
+      "answers": [
+        {
+          "text": "Cold, dry and windy",
+          "dosha": "vata"
+        },
+        {
+          "text": "Hot and sunny",
+          "dosha": "pitta"
+        },
+        {
+          "text": "Sudden changes of weather or season",
+          "dosha": "vata"
+        },
+        {
+          "text": "Cold, wet and grey",
+          "dosha": "kapha"
+        }
+      ]
     },
     {
-      "title": "Activity style",
-      "answers": {
-        "vata": "Restless; always on the move",
-        "pitta": "Competitive and goal-driven",
-        "kapha": "Relaxed; I prefer a gentle pace"
-      }
+      "title": "What is your natural approach to exercise?",
+      "context": "Think about what you choose when nobody else sets the plan.",
+      "answers": [
+        {
+          "text": "Competitive; I like to track progress and win",
+          "dosha": "pitta"
+        },
+        {
+          "text": "Restless; I like variety and short bursts",
+          "dosha": "vata"
+        },
+        {
+          "text": "Gentle and steady; I have stamina once I start",
+          "dosha": "kapha"
+        },
+        {
+          "text": "Intense; I push hard, sometimes until I overheat",
+          "dosha": "pitta"
+        }
+      ]
     },
     {
-      "title": "Money",
-      "answers": {
-        "vata": "I spend on impulse",
-        "pitta": "I spend on planned, quality purchases",
-        "kapha": "I save and hold on to things"
-      }
+      "title": "How do you handle money?",
+      "context": "Think about everyday spending, not one-off big purchases.",
+      "answers": [
+        {
+          "text": "I spend on impulse, often on small things",
+          "dosha": "vata"
+        },
+        {
+          "text": "I save and hold on to what I have",
+          "dosha": "kapha"
+        },
+        {
+          "text": "I spend on planned, good-quality purchases",
+          "dosha": "pitta"
+        },
+        {
+          "text": "I am generous with others but careful with myself",
+          "dosha": "kapha"
+        }
+      ]
     },
     {
-      "title": "At my best I am",
-      "answers": {
-        "vata": "Creative and enthusiastic",
-        "pitta": "Courageous and ambitious",
-        "kapha": "Loving, patient and calm"
-      }
+      "title": "What do people value in you when you are at your best?",
+      "context": "Think of how friends or colleagues would describe you.",
+      "answers": [
+        {
+          "text": "Creativity and enthusiasm",
+          "dosha": "vata"
+        },
+        {
+          "text": "Courage, drive and clear leadership",
+          "dosha": "pitta"
+        },
+        {
+          "text": "Quick thinking and openness to new ideas",
+          "dosha": "vata"
+        },
+        {
+          "text": "Patience, loyalty and calm",
+          "dosha": "kapha"
+        }
+      ]
     },
     {
-      "title": "Weight over time",
-      "answers": {
-        "vata": "I lose weight easily",
-        "pitta": "Stays fairly stable",
-        "kapha": "I gain weight easily"
-      }
+      "title": "How has your weight behaved over the years?",
+      "context": "Leave out changes from pregnancy, illness or medication.",
+      "answers": [
+        {
+          "text": "It stays fairly stable",
+          "dosha": "pitta"
+        },
+        {
+          "text": "I lose weight easily and find it hard to gain",
+          "dosha": "vata"
+        },
+        {
+          "text": "I gain weight easily and lose it slowly",
+          "dosha": "kapha"
+        },
+        {
+          "text": "I can gain or lose with moderate effort when I choose",
+          "dosha": "pitta"
+        }
+      ]
     },
     {
-      "title": "Daily routine",
-      "answers": {
-        "vata": "Irregular; every day is different",
-        "pitta": "Organised and planned",
-        "kapha": "Steady; I don't like change"
-      }
+      "title": "How do you feel about routine?",
+      "context": "Think about your days off as well as working days.",
+      "answers": [
+        {
+          "text": "Irregular; every day is different",
+          "dosha": "vata"
+        },
+        {
+          "text": "Organised; I plan my day and like to stick to it",
+          "dosha": "pitta"
+        },
+        {
+          "text": "Steady; I like the same rhythm and dislike change",
+          "dosha": "kapha"
+        },
+        {
+          "text": "Happy to go along with other people's plans",
+          "dosha": "kapha"
+        }
+      ]
     }
   ]
 }

@@ -236,6 +236,11 @@ legend {
   margin-bottom: 0.5rem;
 }
 
+.question-context {
+  color: var(--muted);
+  margin: 0 0 1rem;
+}
+
 .options {
   display: grid;
   gap: 0.75rem;

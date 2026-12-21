@@ -17,25 +17,34 @@ All text in the quiz lives in these JSON files, so it can be changed without tou
   "name": "Teen test",
   "questions": [
     {
-      "title": "My build",
-      "answers": {
-        "vata": "Lean; I grow tall fast and it is hard to put on weight",
-        "pitta": "Medium and athletic",
-        "kapha": "Sturdy; I put on weight easily"
-      }
+      "title": "How does your skin feel most of the time?",
+      "context": "Think about a normal week, not a day after sport or a cold, windy trip.",
+      "answers": [
+        { "text": "Dry, and it gets rough or flaky in winter", "dosha": "vata" },
+        { "text": "Warm, and it gets red, spotty or sunburnt fast", "dosha": "pitta" },
+        { "text": "Cool to touch, and my lips crack easily", "dosha": "vata" },
+        { "text": "Soft and smooth, and a bit oily", "dosha": "kapha" }
+      ]
     }
   ]
 }
 ```
 
+- `title` is the question, shown as the heading.
+- `context` is a short hint shown under it, telling people what situation to think of.
+- `answers` holds four answers, each with its `text` and the `dosha` it scores for.
+
 Rules the build enforces:
 
 - Exactly 18 questions per test.
-- Each question has exactly three answers, one each under `vata`, `pitta` and `kapha`. No other keys are allowed.
+- Each question has exactly four answers. Every Dosha (`vata`, `pitta`, `kapha`) has at least one, so one Dosha has two. That stops people from matching answers to Doshas one-to-one.
+- Across a test, each Dosha has the second answer in exactly 6 questions, so no Dosha gets an edge.
 - No text may be empty.
 - `id` must be `teen` in `teen.json` and `adult` in `adult.json`.
 
-The Dosha keys are never shown to users, and the three answers appear in a random order on every run.
+The Dosha keys are never shown to users, and the four answers appear in a random order on every run. Write the two answers that share a Dosha about different things (for example, dry skin and cracked lips), not as two wordings of the same idea.
+
+The Teen test leaves out questions about weight or body build on purpose. A unit test checks for this.
 
 ## Result page (`results.json`)
 

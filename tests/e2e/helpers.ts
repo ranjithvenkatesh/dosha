@@ -30,10 +30,16 @@ export async function startTest(page: Page, test: TestId) {
   await expect(page.getByText("Question 1 of 18")).toBeVisible();
 }
 
-/** Picks the answer for the given Dosha by its text; the page itself never says which Dosha it is. */
+/** Text of the first answer for the given Dosha. Some questions have two answers for one Dosha. */
+export function answerText(test: TestId, index: number, dosha: Dosha): string {
+  const answer = tests[test].questions[index]!.answers.find((a) => a.dosha === dosha);
+  if (!answer) throw new Error(`Question ${index + 1} has no ${dosha} answer`);
+  return answer.text;
+}
+
+/** Picks an answer for the given Dosha by its text; the page itself never says which Dosha it is. */
 export async function choose(page: Page, test: TestId, index: number, dosha: Dosha) {
-  const text = tests[test].questions[index]!.answers[dosha];
-  await page.getByRole("radio", { name: text, exact: true }).check();
+  await page.getByRole("radio", { name: answerText(test, index, dosha), exact: true }).check();
 }
 
 export async function answerAll(page: Page, test: TestId, answers: Dosha[]) {
