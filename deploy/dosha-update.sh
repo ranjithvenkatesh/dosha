@@ -3,11 +3,11 @@
 # Run it every 15 minutes from a systemd timer or cron (see deploy/README.md).
 #
 # Settings (environment variables):
-#   DOSHA_DIR      folder that holds compose.yaml   (default: /opt/dosha)
-#   DOSHA_SERVICE  service name in compose.yaml     (default: dosha)
+#   DOSHA_DIR      folder that holds docker-compose.yml (default: /opt/apps/dosha-quiz)
+#   DOSHA_SERVICE  service name in docker-compose.yml   (default: dosha)
 set -eu
 
-DOSHA_DIR=${DOSHA_DIR:-/opt/dosha}
+DOSHA_DIR=${DOSHA_DIR:-/opt/apps/dosha-quiz}
 DOSHA_SERVICE=${DOSHA_SERVICE:-dosha}
 LOCK=/tmp/dosha-update.lock
 

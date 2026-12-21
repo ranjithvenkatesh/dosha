@@ -6,5 +6,5 @@ Requires=docker.service
 
 [Service]
 Type=oneshot
-Environment=DOSHA_DIR=/opt/dosha
+Environment=DOSHA_DIR=/opt/apps/dosha-quiz
 ExecStart=/usr/local/bin/dosha-update.sh
