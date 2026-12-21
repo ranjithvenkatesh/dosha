@@ -2,12 +2,12 @@
 
 These files keep a self-hosted copy of the quiz up to date. Every 15 minutes the server pulls `ghcr.io/ranjithvenkatesh/dosha:main` and, if the image changed, restarts the container with `docker compose up -d`. When nothing changed, the running container is left alone.
 
-| File                   | What it is                                                                           |
-| ---------------------- | ------------------------------------------------------------------------------------ |
+| File                   | What it is                                                                          |
+| ---------------------- | ----------------------------------------------------------------------------------- |
 | `compose.yaml`         | Runs the quiz on port 8080, reachable only from the server itself (for your proxy). |
-| `dosha-update.sh`      | Pulls the image and restarts the container if it changed.                            |
-| `dosha-update.service` | systemd unit that runs the script once.                                              |
-| `dosha-update.timer`   | systemd timer that runs the service every 15 minutes.                                |
+| `dosha-update.sh`      | Pulls the image and restarts the container if it changed.                           |
+| `dosha-update.service` | systemd unit that runs the script once.                                             |
+| `dosha-update.timer`   | systemd timer that runs the service every 15 minutes.                               |
 
 ## Install (systemd)
 
